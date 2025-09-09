@@ -4,7 +4,7 @@ import java.util.Scanner;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        System.out.print("Введите две строки друг за другом, разделитель - пробел \n");
+        System.out.println("Введите две строки друг за другом, разделитель - пробел");
         Scanner scanner = new Scanner(System.in);
         String a = scanner.next();
         String b = scanner.next();
